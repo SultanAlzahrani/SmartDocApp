@@ -1,0 +1,1 @@
+from /Back_end: uvicorn app.main:app --reload

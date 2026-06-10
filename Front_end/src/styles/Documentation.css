@@ -1,0 +1,56 @@
+.documentation-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+  color: #2c3e50;
+  line-height: 1.7;
+}
+
+.doc-header {
+  border-bottom: 2px solid #f0f0f0;
+  margin-bottom: 30px;
+}
+
+.doc-header h1 {
+  font-size: 2.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.doc-header p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.doc-section {
+  margin-top: 32px;
+}
+
+.doc-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+  color: #34495e;
+}
+
+.doc-section ul,
+.doc-section ol {
+  padding-left: 20px;
+  margin-bottom: 0.5rem;
+}
+
+.doc-section ul li,
+.doc-section ol li {
+  margin-bottom: 6px;
+}
+
+.doc-code {
+  background: #f4f4f4;
+  padding: 14px;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 0.95rem;
+  overflow-x: auto;
+}
